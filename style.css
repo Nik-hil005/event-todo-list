@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #5f3287, #4aa3c0);
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+.parent {
+    max-width: 60rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    
+}
+
+.card {
+    background: #f2f2f2;
+    width: 480px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    max-height: 34rem;
+}
+
+.card h2 {
+    color: #5a67d8;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 80px;
+}
+
+
+input[type="submit"] {
+    background: linear-gradient(to right, #63c5b8, #4aa3c0);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.topButtons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#clearAll,
+#addSample {
+    width: 48%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(to right, #63c5b8, #4aa3c0);
+}
+
+.event-group {
+    overflow: scroll;
+    max-height: 24rem;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.button-group {
+    margin-bottom: 1em;
+}
+
+.event_cards {
+    min-height: 200px;
+   
+}
+
+.event_card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    position: relative;
+}
+
+.event_card button {
+    background: #e6e8ff;
+    color: #5a91d8;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin: 6px 0;
+}
+
+.deletebtn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: red;
+    color: white;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.bottomCard {
+    background: #f2f2f2;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    background: #f2f2f2;
+    max-width: 63rem;
+}
+
+.bottomCard h2 {
+    color: #5a8cd8;
+    margin-bottom: 15px;
+}
+
+.keyBox {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+#keyPressed {
+    font-size: large;
+    font-weight: bold;
+    color: #5a91d8;
+    margin: 0;
+}
