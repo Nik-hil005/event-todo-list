@@ -1,76 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-</head>
-
-<body>
-
+  <body>
     <h1>Event Dashboard</h1>
 
     <div class="container">
+      <div class="card">
+        <h2>Add Event</h2>
 
-        <div class="card">
-            <h2>Add Event</h2>
+        <form id="form">
+          <label>Event Title:</label>
+          <input type="text" id="eventTitle" />
 
-            <form id="form">
+          <label>Event Date:</label>
+          <input type="date" id="eventDate" />
 
-                <label>Event Title:</label>
-                <input type="text" id="eventTitle">
+          <label>Category:</label>
+          <select id="category">
+            <option value="Conference">Conference</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Meetup">Meetup</option>
+            <option value="Webinar">Webinar</option>
+            <option value="Social">Social</option>
+          </select>
 
-                <label>Event Date:</label>
-                <input type="date" id="eventDate">
+          <label>Description:</label>
+          <textarea id="description"></textarea>
 
-                <label>Category:</label>
-                <select id="category">
-                    <option value="Conference">Conference</option>
-                    <option value="Workshop">Workshop</option>
-                    <option value="Meetup">Meetup</option>
-                    <option value="Webinar">Webinar</option>
-                    <option value="Social">Social</option>
-                </select>
+          <input type="submit" class="btn" value="Add Event" />
+        </form>
+      </div>
 
-                <label>Description:</label>
-                <textarea id="description"></textarea>
+      <div class="card">
+        <h2>My Events</h2>
 
-                <input type="submit" class="btn" value="Add Event">
-
-            </form>
+        <div class="events">
+          <div class="button-group">
+            <button id="clearAll">Clear All Events</button>
+            <button id="addSample">Add Sample Events</button>
+          </div>
+          <div class="event-group">
+            <div class="event_cards"></div>
+          </div>
         </div>
-
-        <div class="card">
-            <h2>My Events</h2>
-
-            <div class="events">
-                <div class="button-group">
-                    <button id="clearAll">Clear All Events</button>
-                    <button id="addSample">Add Sample Events</button>
-                </div>
-                <div class="event-group">
-                    <div class="event_cards"></div>
-                </div>
-            </div>
-        </div>
-
+      </div>
     </div>
 
     <div class="bottomCard">
-        <h2>DOM Manipulation Demo</h2>
+      <h2>DOM Manipulation Demo</h2>
 
-        <p>Press any key on your keyboard to see DOM manipulation in action.</p>
+      <p>Press any key on your keyboard to see DOM manipulation in action.</p>
 
-        <div class="keyBox">
-            <h3>Last Key Pressed:</h3>
-            <p id="keyPressed">None</p>
-        </div>
+      <div class="keyBox">
+        <h3>Last Key Pressed:</h3>
+        <p id="keyPressed">None</p>
+      </div>
     </div>
 
-
     <script src="script.js"></script>
-
-</body>
+  </body>
+</html>
